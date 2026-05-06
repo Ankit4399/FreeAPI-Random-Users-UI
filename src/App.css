@@ -1,0 +1,113 @@
+/* ===== Global Dark Theme ===== */
+.app.dark {
+  min-height: 100vh;
+  padding: 30px;
+  background: linear-gradient(135deg, #0f172a, #1e293b);
+  color: #e2e8f0;
+}
+
+/* ===== Title ===== */
+.title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 30px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  background: linear-gradient(90deg, #38bdf8, #6366f1);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ===== Loading ===== */
+.loading {
+  text-align: center;
+  font-size: 18px;
+  color: #94a3b8;
+}
+
+/* ===== Grid ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 24px;
+}
+
+/* ===== Card ===== */
+.card {
+  background: rgba(30, 41, 59, 0.6);
+  backdrop-filter: blur(12px);
+  border-radius: 18px;
+  padding: 20px;
+  text-align: center;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Glow effect */
+.card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, transparent, rgba(99, 102, 241, 0.3), transparent);
+  opacity: 0;
+  transition: 0.5s;
+}
+
+.card:hover::before {
+  opacity: 1;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.3);
+}
+
+/* ===== Avatar ===== */
+.avatar {
+  width: 95px;
+  height: 95px;
+  border-radius: 50%;
+  border: 3px solid #6366f1;
+  padding: 2px;
+  transition: 0.3s;
+}
+
+.card:hover .avatar {
+  transform: scale(1.1);
+}
+
+/* ===== Name ===== */
+.name {
+  font-size: 18px;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+/* ===== Email ===== */
+.email {
+  font-size: 13px;
+  color: #94a3b8;
+  margin-bottom: 12px;
+  word-break: break-all;
+}
+
+/* ===== Info Section ===== */
+.info {
+  font-size: 13px;
+  text-align: left;
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+/* ===== Info Icons Spacing ===== */
+.info p {
+  margin: 4px 0;
+}
+
+/* ===== Subtle Divider ===== */
+.info p:not(:last-child) {
+  border-bottom: 1px dashed rgba(255, 255, 255, 0.05);
+  padding-bottom: 4px;
+}
